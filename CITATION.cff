@@ -12,7 +12,6 @@ authors:
     email: CraigEllrod@gmail.com
 version: 0.1.0
 date-released: "2026-10-01"
-license-url: "https://github.com/proofprotocol/PP-SPEC-034-owasp-aivss-mapping/blob/main/LICENSE.md"
 repository-code: "https://github.com/proofprotocol/PP-SPEC-034-owasp-aivss-mapping"
 url: "https://proofprotocol.io"
 # doi: "10.5281/zenodo.XXXXXXXX"   # add after Zenodo release
@@ -23,3 +22,5 @@ keywords:
   - independent verification
   - AI assurance
   - adversarial testing
+license: Apache-2.0
+license-url: "LICENSE.md"
