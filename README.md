@@ -26,7 +26,7 @@ See the normative specification's **Source Framework, Attribution, and License**
 
 ## Ownership and external framework notice
 
-This mapping specification is a Proof Protocol / Craig Thomas Ellrod. work. The referenced external framework, its trademarks, specifications, and associated intellectual property remain with their respective owners or maintainers. No affiliation, endorsement, certification, or sponsorship is implied.
+This mapping specification is a Proof Protocol / Craig Thomas Ellrod work. The referenced external framework, its trademarks, specifications, and associated intellectual property remain with their respective owners or maintainers. No affiliation, endorsement, certification, or sponsorship is implied.
 
 ---
 
