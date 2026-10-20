@@ -1,7 +1,7 @@
 # Acknowledgements
 
 Work: PP-SPEC-034: Proof of Efficacy Mapping to OWASP AIVSS
-Licensor: Nebulonium, Inc., dba HACKERverse (Proof Protocol)
+Licensor: Craig Thomas Ellrod (Proof Protocol)
 
 [ACKNOWLEDGED]
 None

@@ -1,7 +1,7 @@
 # PP-SPEC-034: Proof of Efficacy Mapping to OWASP AIVSS
 
 **Status:** DRAFT v0.1  
-**Author:** Craig Ellrod, Nebulonium, Inc. (dba HACKERverse®)  
+**Author:** Craig Thomas Ellrod  
 **License:** Proof Protocol License 1.0; text Apache License 2.0 under Part A. See LICENSE.md.
 **Normative specification:** [`PP-SPEC-034-OWASP-AIVSS-Mapping.md`](./PP-SPEC-034-OWASP-AIVSS-Mapping.md)
 
@@ -26,7 +26,7 @@ See the normative specification's **Source Framework, Attribution, and License**
 
 ## Ownership and external framework notice
 
-This mapping specification is a Proof Protocol / Nebulonium, Inc. work. The referenced external framework, its trademarks, specifications, and associated intellectual property remain with their respective owners or maintainers. No affiliation, endorsement, certification, or sponsorship is implied.
+This mapping specification is a Proof Protocol / Craig Thomas Ellrod work. The referenced external framework, its trademarks, specifications, and associated intellectual property remain with their respective owners or maintainers. No affiliation, endorsement, certification, or sponsorship is implied.
 
 ---
 

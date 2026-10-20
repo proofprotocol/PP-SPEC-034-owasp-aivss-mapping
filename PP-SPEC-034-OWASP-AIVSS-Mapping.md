@@ -3,7 +3,7 @@
 | Field | Value |
 |---|---|
 | Status | DRAFT v0.1 |
-| Author | Craig Ellrod, Nebulonium, Inc. (dba HACKERverse®) |
+| Author | Craig Thomas Ellrod |
 | Date | October 1, 2026 |
 | License | Apache License 2.0 |
 | Maps to | OWASP AI Vulnerability Scoring System (AIVSS), including the current Agentic AI scoring methodology |
@@ -101,7 +101,7 @@ A framework mapping therefore establishes **interoperability**, not architectura
 
 ## 8. Relationship to Proof Protocol
 
-This mapping is part of the Proof Protocol specification family maintained by Nebulonium, Inc. It is designed to let existing cybersecurity and AI-security frameworks supply threat, risk, control, design, identity, or testing context while Proof Protocol supplies a common evidence and efficacy layer.
+This mapping is part of the Proof Protocol specification family maintained by Craig Thomas Ellrod. It is designed to let existing cybersecurity and AI-security frameworks supply threat, risk, control, design, identity, or testing context while Proof Protocol supplies a common evidence and efficacy layer.
 
 The mapping is intentionally asymmetric:
 

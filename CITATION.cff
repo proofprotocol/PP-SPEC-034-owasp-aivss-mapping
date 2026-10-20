@@ -8,8 +8,8 @@ type: software
 authors:
   - family-names: Ellrod
     given-names: Craig
-    affiliation: "Nebulonium, Inc. (dba HACKERverse)"
-    email: craig@hackerverse.ai
+    affiliation: "Craig Thomas Ellrod"
+    email: CraigEllrod@gmail.com
 version: 0.1.0
 date-released: "2026-10-01"
 repository-code: "https://github.com/proofprotocol/PP-SPEC-034-owasp-aivss-mapping"
