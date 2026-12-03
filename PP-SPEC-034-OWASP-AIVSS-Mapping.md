@@ -119,7 +119,7 @@ No affiliation, endorsement, certification, or sponsorship by the maintainers of
 
 **Use in this mapping.** CC BY-SA permits sharing and adaptation, including commercial use, with attribution and ShareAlike for adapted material. Because Proof Protocol uses Apache License 2.0, this mapping should reference identifiers and independently describe the crosswalk rather than incorporate adapted AIVSS text that would need to be distributed under CC BY-SA.
 
-This license determination applies to the referenced upstream material, not to this Proof Protocol mapping specification. This mapping remains Licensed under the Proof Protocol License 1.0 (see LICENSE.md); text Apache License 2.0 under Part A. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
+This license determination applies to the referenced upstream material, not to this Proof Protocol mapping specification. This mapping remains Licensed under the Proof Protocol License 1.1 (see LICENSE.md); text of this version Apache License 2.0 (Part A6), later versions CC BY 4.0. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
 
 ## 10. References
 
