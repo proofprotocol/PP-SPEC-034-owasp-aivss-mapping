@@ -2,7 +2,7 @@
 
 **Status:** DRAFT v0.1  
 **Author:** Craig Thomas Ellrod  
-**License:** Proof Protocol License 1.1; text of this version Apache License 2.0 (Part A6), later versions CC BY 4.0. See LICENSE.md.
+**License:** Proof Protocol License 1.1; text CC BY 4.0 from the December 2, 2026 release, earlier releases Apache License 2.0 (Part A6). See LICENSE.md.
 **Normative specification:** [`PP-SPEC-034-OWASP-AIVSS-Mapping.md`](./PP-SPEC-034-OWASP-AIVSS-Mapping.md)
 
 This repository contains the Proof Protocol mapping from **OWASP AIVSS** to Proof of Efficacy evidence.
@@ -20,7 +20,7 @@ See the normative specification's **Source Framework, Attribution, and License**
 ## Files
 
 - `PP-SPEC-034-OWASP-AIVSS-Mapping.md` — normative mapping specification
-- `LICENSE` — Apache License 2.0 license notice
+- `LICENSE.md`: Proof Protocol License 1.1 (specification text CC BY 4.0; earlier releases Apache License 2.0)
 - `CONTRIBUTING.md` — contribution policy
 - `CITATION.cff` — canonical citation metadata
 

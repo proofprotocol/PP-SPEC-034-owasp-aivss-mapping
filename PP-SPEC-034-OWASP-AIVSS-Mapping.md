@@ -5,7 +5,7 @@
 | Status | DRAFT v0.1 |
 | Author | Craig Thomas Ellrod |
 | Date | October 1, 2026 |
-| License | Apache License 2.0 |
+| License | CC BY 4.0 (earlier releases Apache License 2.0) |
 | Maps to | OWASP AI Vulnerability Scoring System (AIVSS), including the current Agentic AI scoring methodology |
 | Series | Proof Protocol Framework Mapping Specifications |
 
@@ -33,8 +33,8 @@ For this mapping, that question is applied to a control, safeguard, design asser
 
 - **Control:** any safeguard, mitigation, or protocol intended to prevent, detect, or respond to a harm.
 - **Attestation:** evidence produced by, or inside the control of, the party being assessed. Attestation can establish that a control exists. It cannot establish that the control works.
-- **Proof:** evidence corroborated by one or more parties structurally independent of the party being assessed. Structural independence is a hard requirement for valid corroboration.
-- **Proof of Efficacy:** corroborated evidence that a specific control, under adversarial conditions similar to deployment, performed as claimed.
+- **Proof:** evidence that meets the Proof Protocol requirements for proof (PP-SPEC-001 and PP-SPEC-014). Attestation alone is never Proof.
+- **Proof of Efficacy:** Proof that a specific control, under adversarial conditions similar to deployment, performed as claimed.
 - **Independent Proof of Efficacy Organization (IPEO):** a structurally independent party that produces Proof of Efficacy.
 
 ## 4. Metric Definitions
@@ -95,7 +95,7 @@ External frameworks can identify **what to test**: threats, vulnerabilities, con
 
 No external framework is required for Proof Protocol to operate. A Proof Protocol implementation MAY use MAESTRO, MITRE ATLAS, OWASP, AIVSS, a proprietary threat model, another recognized framework, or no external framework at all when the test condition is otherwise sufficiently defined.
 
-Adding, replacing, muting, or removing a framework mapping does not alter the Proof Protocol architecture, evidence model, Proof of Efficacy determination, ProofBundle™, ProofStamp™, ProofRegister™, or independent corroboration requirements.
+Adding, replacing, muting, or removing a framework mapping does not alter the Proof Protocol architecture, evidence model, Proof of Efficacy determination, ProofBundle™, ProofStamp™, ProofRegister™, or proof requirements.
 
 A framework mapping therefore establishes **interoperability**, not architectural dependency.
 
@@ -117,9 +117,9 @@ No affiliation, endorsement, certification, or sponsorship by the maintainers of
 - **Upstream license status:** CC BY-SA 4.0 is stated for the published AIVSS scoring document; the repository contains a LICENSE.md.
 - **Proof Protocol reuse determination:** **YES, WITH CONDITIONS**
 
-**Use in this mapping.** CC BY-SA permits sharing and adaptation, including commercial use, with attribution and ShareAlike for adapted material. Because Proof Protocol uses Apache License 2.0, this mapping should reference identifiers and independently describe the crosswalk rather than incorporate adapted AIVSS text that would need to be distributed under CC BY-SA.
+**Use in this mapping.** CC BY-SA permits sharing and adaptation, including commercial use, with attribution and ShareAlike for adapted material. Because Proof Protocol uses CC BY 4.0 rather than CC BY-SA, this mapping should reference identifiers and independently describe the crosswalk rather than incorporate adapted AIVSS text that would need to be distributed under CC BY-SA.
 
-This license determination applies to the referenced upstream material, not to this Proof Protocol mapping specification. This mapping remains Licensed under the Proof Protocol License 1.1 (see LICENSE.md); text of this version Apache License 2.0 (Part A6), later versions CC BY 4.0. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
+This license determination applies to the referenced upstream material, not to this Proof Protocol mapping specification. This mapping remains Licensed under the Proof Protocol License 1.1 (see LICENSE.md); text CC BY 4.0 from the December 2, 2026 release, earlier releases Apache License 2.0 (Part A6). Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
 
 ## 10. References
 
@@ -133,4 +133,4 @@ Each release SHOULD be anchored with a dated identifier and, where available, a 
 
 ---
 
-*Proof Protocol · proofprotocol.io · Apache License 2.0*
+*Proof Protocol · proofprotocol.io · CC BY 4.0*
