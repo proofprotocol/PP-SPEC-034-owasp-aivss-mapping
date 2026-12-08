@@ -10,8 +10,8 @@ authors:
     given-names: Craig
     affiliation: "Craig Thomas Ellrod"
     email: CraigEllrod@gmail.com
-version: 0.1.0
-date-released: "2026-10-01"
+version: "0.2"
+date-released: "2026-12-07"
 repository-code: "https://github.com/proofprotocol/PP-SPEC-034-owasp-aivss-mapping"
 url: "https://proofprotocol.io"
 # doi: "10.5281/zenodo.XXXXXXXX"   # add after Zenodo release
